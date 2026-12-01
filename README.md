@@ -4,15 +4,17 @@
 > [my participation certificate](https://hackathon.polymath42.com/cert/mike-fratzeskakis)).
 > The original repository is [pvardalas/prova](https://github.com/pvardalas/prova).
 >
+> An agentic AI system that processes company files, prioritises customers and makes
+> outbound calls in Greek for insurance policy renewals within legal constraints,
+> using Python, SQLite, FastAPI, Gemini Live and MCP.
+>
 > **My contributions**
-> - Built the setup agent's file ingestion and setup workflow, with safeguards against
->   prompt injection hidden in uploaded documents
-> - Implemented consent-based call routing and customer prioritisation
-> - Wrote adversarial tests with malicious instructions planted in documents, to check
->   that the system blocks unauthorised actions
+> - Built the setup agent's file ingestion and setup workflow with prompt-injection safeguards
+> - Implemented consent-based call routing and prioritisation
+> - Tested that the system blocks unauthorised actions, using adversarial tests with
+>   malicious instructions planted in documents
 >
 > **Team:** Panagiotis Vardalas · Andreas Rigoutsos · Mike Fratzeskakis · Christopher Nyirenda · Elena
-
 
 # Prova
 
