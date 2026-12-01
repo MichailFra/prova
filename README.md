@@ -1,12 +1,12 @@
 > **About this fork**
-> Prova was built and presented at the **Gen AI Summit Hackathon** by a team of 5
+> Prova is an Agentic AI system that processes company files, prioritises customers and makes
+> outbound calls in Greek for insurance policy renewals within legal constraints,
+> using Python, SQLite, FastAPI, Gemini Live and MCP.
+>
+> Built and presented at the **Gen AI Summit Hackathon**
 > ([submissions](https://hackathon.polymath42.com/submissions) ·
 > [my participation certificate](https://hackathon.polymath42.com/cert/mike-fratzeskakis)).
 > The original repository is [pvardalas/prova](https://github.com/pvardalas/prova).
->
-> An agentic AI system that processes company files, prioritises customers and makes
-> outbound calls in Greek for insurance policy renewals within legal constraints,
-> using Python, SQLite, FastAPI, Gemini Live and MCP.
 >
 > **My contributions**
 > - Built the setup agent's file ingestion and setup workflow with prompt-injection safeguards
