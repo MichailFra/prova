@@ -4,7 +4,7 @@
 > using Python, SQLite, FastAPI, Gemini Live and MCP.
 >
 > Built and presented at the **Gen AI Summit Hackathon**
-> ([submissions](https://hackathon.polymath42.com/submissions) ·
+> ([submissions](https://hackathon.polymath42.com/submissions) ,
 > [my participation certificate](https://hackathon.polymath42.com/cert/mike-fratzeskakis)).
 > The original repository is [pvardalas/prova](https://github.com/pvardalas/prova).
 >
