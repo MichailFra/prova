@@ -15,7 +15,7 @@
 > - Tested that the system blocks unauthorised actions, using adversarial tests with
 >   malicious instructions planted in documents
 >
-> **Team:** Panagiotis Vardalas · Andreas Rigoutsos · Mike Fratzeskakis · Christopher Nyirenda · Elena
+> **Team:** Panagiotis Vardalas · Andreas Rigoutsos · Michail Fratzeskakis · Christopher Nyirenda · Elena
 
 # Prova
 
