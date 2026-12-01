@@ -1,3 +1,19 @@
+> **About this fork**
+> Prova was built and presented at the **Gen AI Summit Hackathon** by a team of 5
+> ([submissions](https://hackathon.polymath42.com/submissions) ·
+> [my participation certificate](https://hackathon.polymath42.com/cert/mike-fratzeskakis)).
+> The original repository is [pvardalas/prova](https://github.com/pvardalas/prova).
+>
+> **My contributions**
+> - Built the setup agent's file ingestion and setup workflow, with safeguards against
+>   prompt injection hidden in uploaded documents
+> - Implemented consent-based call routing and customer prioritisation
+> - Wrote adversarial tests with malicious instructions planted in documents, to check
+>   that the system blocks unauthorised actions
+>
+> **Team:** Panagiotis Vardalas · Andreas Rigoutsos · Mike Fratzeskakis · Christopher Nyirenda · Elena
+
+
 # Prova
 
 A call desk for one small business and its own customers. The owner hands over a messy customer file,
